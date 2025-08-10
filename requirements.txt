@@ -1,0 +1,12 @@
+# Core reinforcement learning and environment dependencies
+gymnasium[mujoco]>=1.0.0
+torch>=2.0.0
+numpy>=1.21.0
+matplotlib>=3.5.0
+
+# Additional dependencies for environment rendering and physics
+mujoco>=2.3.0
+imageio>=2.22.0
+
+# Optional: For enhanced visualization and logging
+tensorboard>=2.10.0
